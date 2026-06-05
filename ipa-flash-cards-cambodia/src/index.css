@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-khmer: "Kantumruy Pro", ui-sans-serif, system-ui, sans-serif;
+
+  --color-duo-green: #58CC02;
+  --color-duo-green-dark: #46A302;
+  --color-duo-blue: #1CB0F6;
+  --color-duo-blue-dark: #1899D6;
+  --color-duo-red: #FF4B4B;
+  --color-duo-red-dark: #E53935;
+  --color-duo-yellow: #FFC800;
+  --color-duo-yellow-dark: #E5B400;
+  --color-duo-gray: #F7F7F7;
+  --color-duo-gray-dark: #e5e5e5;
+  --color-duo-text: #4B4B4B;
+}
+
+@layer utilities {
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}
+

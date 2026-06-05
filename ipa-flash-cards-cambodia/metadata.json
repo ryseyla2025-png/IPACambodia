@@ -1,0 +1,8 @@
+{
+  "name": "IPA Flash Cards Cambodia",
+  "description": "Learn English Pronunciation Through Visual Flash Cards designed for Cambodian students",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
